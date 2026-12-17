@@ -4,7 +4,7 @@
 
 | Week | Practice | Evidence and proposed target |
 |---|---|---|
-| **1 · First commit** | 10 min setup, 30 min exploration and tests, 20 min implementation and review. Complete PF-12 with synthetic data. | 90% produce a passing commit within the hour and explain one rejected input. Log time to first scan and setup blockers. |
+| **1 · First commit** | 10 min setup and first prompt, 30 min exploration and tests, 20 min implementation and review. Complete PF-12 with synthetic data. | 90% produce a passing commit within the hour and explain one rejected input. Log time to first scan and setup blockers. |
 | **2 · Repository context** | 10 min demo, 35 min paired work, 15 min teach-back. Scan one approved checkout locally. Verify one finding manually and improve setup or agent guidance. | 80% have a teammate reproduce a verification command from their revised instructions. Record false positives separately. |
 | **3 · Review a real change** | 10 min scope a low-risk ticket, 35 min reproduce and fix, 15 min peer review. Require a regression test, a minimal diff and normal CI. | 75% submit a reviewable patch. Reviewers check evidence, scope and author understanding. Compare rework with baseline. |
 | **4 · Independent repeat** | 35 min independent second task, 15 min peer demo, 10 min retrospective. Publish a team playbook with examples and escalation contacts. | 70% complete a second verified task without facilitator intervention and explain one agent suggestion they questioned. |
