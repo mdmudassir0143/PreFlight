@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  />
+  <title>Preflight · Day One</title
+  ><link rel="stylesheet" href="style.css" />
+  <header>
+    <nav>
+      <strong
+        ><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
+          <rect width="32" height="32" rx="9" fill="#234ee8" />
+          <path fill="white" d="M5 14 27 5 18 27 15 17 23 9 13 16Z" /></svg
+        >Preflight</strong
+      ><span class="sep">/</span> Day One
+      <a href="https://github.com/mdmudassir0143/PreFlight#readme"
+        >Workshop guide ↗</a
+      >
+    </nav>
+  </header>
+  <main>
+    <div class="top">
+      <div>
+        <small>PLATFORM ENGINEERING &nbsp; / &nbsp; PF-12</small>
+        <h1>Repository checkup</h1>
+      </div>
+      <div class="tools">
+        <select aria-label="Example repository" id="repo"></select
+        ><button id="save">↓ &nbsp; Export report</button>
+      </div>
+    </div>
+    <div class="grid">
+      <section>
+        <div class="summary">
+          <div class="ring"><b id="count"></b></div>
+          <div>
+            <h2 id="headline"></h2>
+            <div id="stats"></div>
+          </div>
+        </div>
+        <div class="bar">
+          <h3>Findings</h3>
+          <button id="filter" aria-pressed="false">Issues only</button>
+        </div>
+        <div id="rows"></div>
+        <footer>
+          <span>Sample files</span
+          ><button id="files">View source files ↗</button>
+        </footer>
+      </section>
+      <aside>
+        <div class="art">
+          <svg id="scene" viewBox="0 0 400 122" aria-hidden="true">
+            <circle cx="294" cy="65" r="41" fill="#ffac58" />
+            <path
+              d="M0 96 80 57 125 83 215 28 325 94 400 53V125H0"
+              fill="#90b5fa"
+            />
+            <path d="m167 58 48-30 53 32-41-14-9 8-11-11Z" fill="white" />
+            <path
+              d="M0 84 105 105 179 78 225 88 316 57 400 91V125H0"
+              fill="#4676ed"
+            />
+            <path
+              d="M0 111 105 89 200 115 319 91 400 69V125H0"
+              fill="#2048c9"
+            />
+            <path
+              d="M0 57 Q84 80 145 29"
+              stroke="#173885"
+              fill="none"
+              stroke-dasharray="5 4"
+            />
+            <path d="m134 24 35-15-14 34-5-14 13-15-17 13Z" fill="#112966" />
+          </svg>
+        </div>
+        <article>
+          <small id="step"></small>
+          <h2 id="title"></h2>
+          <p id="task"></p>
+          <div id="prompt"></div>
+          <button id="copy">Copy prompt</button>
+          <p id="result" role="status"></p>
+          <div class="actions">
+            <button id="back">← Back</button
+            ><button id="next">Next step →</button>
+          </div>
+        </article>
+      </aside>
+    </div>
+    <p class="note">
+      Synthetic repositories · Checks run in this browser. Use the CLI to
+      inspect a local project.
+    </p>
+  </main>
+  <dialog>
+    <form method="dialog"><button>Close</button></form>
+    <h2>Sample files</h2>
+    <pre></pre>
+  </dialog>
+  <script type="module" src="app.js"></script>
+</html>
