@@ -62,6 +62,23 @@ export function scan(files) {
     "package.json",
     "Define a test script that runs the project checks.",
   );
-  // PF-12: add the "Documented tests" rule here.
+  // Match a standalone command on one line, allowing Markdown delimiters.
+  const command =
+    /(?:^|[\s`"'(>])npm[ \t]+(?:run[ \t]+)?test(?=$|[\s`"'),;!?]|\.(?=\s|$))/;
+  if (hasTest) {
+    check(
+      "Documented tests",
+      command.test(readme),
+      "README.md",
+      "Add `npm test` to README.md so contributors can verify changes.",
+    );
+  } else {
+    rows.push([
+      "Documented tests",
+      "Skip",
+      "package.json",
+      "No test script to document.",
+    ]);
+  }
   return rows;
 }
