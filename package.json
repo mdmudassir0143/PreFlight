@@ -8,6 +8,7 @@
   "scripts": {
     "start": "node src/server.js",
     "test": "node --test",
-    "scan": "node src/cli.js"
+    "scan": "node src/cli.js",
+    "verify": "node src/verify.js"
   }
 }

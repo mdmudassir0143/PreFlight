@@ -14,4 +14,20 @@ Before class, clone main into a clean folder. Confirm Node 22+, Git author setup
 | Behind at minute 40 | Start with the Atlas warning and Orbit pass. Pair for missing cases before declaring success. |
 | Finished early | Compare two proposed boundaries for npm test. Add a negative case and defend the trade-off. |
 
-**Reviewer shortcut** Use a separate clone of solution, run npm test, then npm start. Advance to Check ticket. The dashboard checks samples only. Inspect the actual test assertions and staged changes too.
+## Reviewer shortcut
+
+In a clean checkout of `main`, run `npm test` (green), then `npm run verify` (PF-12 open, exit 1). The first command tests existing behavior. The second checks the feature the learner will add.
+
+For a separate reference checkout, stop any server on port 4173 first.
+
+```sh
+git clone --branch solution https://github.com/mdmudassir0143/PreFlight.git PreFlight-reference
+cd PreFlight-reference
+npm test
+npm run verify
+npm start
+```
+
+Select the sixth segment above the prompt, then **Check my work**. The samples should match. Leave the confirmation unchecked during a walkthrough unless you actually made the commit.
+
+**Exit check** Ask the learner to show a failing assertion from before the fix, the same test passing afterward, and one input that still fools the rule. A green dashboard alone doesn’t demonstrate those skills.
